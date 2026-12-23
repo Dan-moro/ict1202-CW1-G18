@@ -1,0 +1,108 @@
+START
+  SET GROUP_TAG = "D-G18"
+  SET CASE_VERSION = "Case 33, Version C"
+  SET CLIENT_NAME = "A small events company"
+
+  SET MIN_GUESTS = 10
+  SET MAX_GUESTS = 2000
+
+ 	 SET RATE_SMALL_STANDARD = 25000
+  	SET RATE_SMALL_PREMIUM = 40000
+  	SET RATE_SMALL_VEGETARIAN = 20000
+
+ 	SET RATE_MED_STANDARD = 22000
+SET RATE_MED_PREMIUM = 36000
+  	SET RATE_MED_VEGETARIAN = 18000
+
+ SET RATE_LRG_STANDARD = 20000
+  	SET RATE_LRG_PREMIUM = 32000
+  	SET RATE_LRG_VEGETARIAN = 16000
+               DECLARE guests AS INTEGER = 0
+               DECLARE menu choice AS INTEGER = 0
+              DECLARE rate_per_plate AS INTEGER = 0
+              DECLARE catering cost AS LONG INTEGER = 0
+              DECLARE band name AS STRING = ""
+              DECLARE menu name AS STRING = ""
+ 
+              DISPLAY "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+              DISPLAY "Event & Venue Hire Calculator | Case 33, Version C | D-G18"
+  DISPLAY "Client: A small events company"
+ 	DISPLAY "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+
+  DISPLAY "ENTER MENU TYPE (1=Standard, 2=Premium, 3=Vegetarian): "
+ 	 INPUT menu choice
+
+ 	 IF menu_choice is NOT a whole number THEN
+      	CLEAR input buffer
+      	DISPLAY "Invalid: Menu type must be 1, 2 or 3. No slip is printed."
+     	 STOP
+ 	 ENDIF
+
+  	IF menu choice = 1 THEN
+   		   SET menu name = "Standard"
+  	ELSE IF menu choice = 2 THEN
+      		SET menu name = "Premium"
+  ELSE IF menu choice = 3 THEN
+     		 SET menu name = "Vegetarian"
+  	ELSE
+    	  DISPLAY "Rejected: Menu type must be 1, 2 or 3. No slip is printed."
+   	   STOP
+ 	 ENDIF
+
+  DISPLAY "ENTER NUMBER OF GUESTS (10-2000): "
+  	INPUT guests
+
+  IF guests is NOT a whole number, THEN
+      		CLEAR input buffer
+No slip is printed."
+      STOP
+  ENDIF
+
+  IF guests < MIN_GUESTS OR guests > MAX_GUESTS THEN
+      DISPLAY "Invalid: Number of guests must be a whole number from 10 to 2,000. No slip is printed."
+      STOP
+      ENDIF
+
+  IF guests <= 99 THEN
+      SET band name = "10-99 guests"
+      IF menu choice = 1 THEN
+          SET rate_per_plate = 25000
+      ELSE IF menu choice = 2 THEN
+          SET rate_per_plate = 40000
+      ELSE
+          SET rate_per_plate = 20000
+      ENDIF
+  ELSE IF guests <= 299 THEN
+      SET band name = "100-299 guests"
+      IF menu choice = 1 THEN
+          SET rate_per_plate = 22000
+      ELSE IF menu_choice = 2 THEN
+          SET rate_per_plate = 36000
+      ELSE
+          SET rate_per_plate = 18000
+      ENDIF
+  ELSE
+      SET band_name = "300-2000 guests"
+      IF menu_choice = 1 THEN
+          SET rate_per_plate = 20000
+      ELSE IF menu_choice = 2 THEN
+          SET rate_per_plate = 32000
+      ELSE
+          SET rate_per_plate = 16000
+      ENDIF
+ 
+  SET catering_cost = guests * rate_per_plate
+
+  DISPLAY "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@”
+  DISPLAY "                  BOOKING RECEIPT"
+  DISPLAY "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+  DISPLAY "Group: ", GROUP_TAG
+  DISPLAY "Case & Version: ", CASE_VERSION
+  DISPLAY "Menu: ", menu name
+  DISPLAY "Guests: ", guests, " (", band name, ")"
+  DISPLAY "Rate per plate: ", " UGX", rate_per_plate, 
+  DISPLAY "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+  DISPLAY "TOTAL: ", " UGX", catering cost
+  DISPLAY “@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@-"
+
+END
