@@ -1,0 +1,32 @@
+﻿
+
+|INPUT|PROCESS|OUTPUT|
+|-|-|-|
+|Program starts (no user input).|Start the program and display its identity details.|Program name, client business name (a small events company)|
+|Menu type code: 1, 2, or 3.|Validate the code. 1 = Standard, 2 = Premium, 3 = Vegetarian. Reject any other code and stop without calculating.|Selected menu category, or a helpful invalid-menu-type message. No slip for invalid input.|
+|Number of guests: whole number from 10 to 2,000.|Validate the guest number. Reject values below 10 or above 2,000 and stop without calculating.|Accepted guest number, or a helpful invalid-number-of-guests message. No slip for invalid input.|
+|Valid number of guests.|Identify the guest band: 10–99, 100–299, or 300–2,000.|Correct guest band is identified.|
+|Valid menu type and guest band.|Use both values to select the correct price per plate from the named rates/constants.|Correct price per plate in UGX is selected|
+|Number of guests and selected price per plate.|Calculate catering total = guests × price per plate.|Catering total in UGX is calculated.|
+|All valid inputs and calculated values.|Prepare and display a slip showing menu type, number of guests, guest band, price per plate, and total.|Clear catering slip/receipt with labelled amounts.|
+
+
+
+
+
+The Rates Used By the Programme
+
+
+
+|Guest band|Standard (1)|Premium (2)|Vegetarian (3)|
+|-|-|-|-|
+|10–99 guests|UGX 25,000|UGX 40,000|UGX 20,000|
+|100–299 guests|UGX 22,000|UGX 36,000|UGX 18,000|
+|300–2,000 guests|UGX 20,000|UGX 32,000|UGX 16,000|
+
+
+
+Validation rule: If menu type is not 1, 2, or 3, or the guest number is not a whole number from 10 to 2,000, display a helpful error message. Do not calculate a total or print a slip.
+
+Calculation: Catering total = number of guests × price per plate.
+
