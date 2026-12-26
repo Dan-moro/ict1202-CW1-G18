@@ -33,7 +33,7 @@ int main(void)
     const char *guestBand;
 
     printf("EVENT AND VENUE HIRE - CATERING BOOKING\n");
-    printf("Client: A Small Events Company\n");
+    printf("Client: A Amiri Events and hire Company\n");
     printf("Group 18\n\n");
 
     /* INPUT and validate menu type */
@@ -137,5 +137,7 @@ int main(void)
 
     return 0;
 }
-
+TUMWESIGE DANIEL VU-BCS-2607-3507-DAY
+MAKUBUYA HENRY VU-BSE-2607-5581-DAY
+ABILI EMMANUEL CASTRO VU-BSF-2607-0176-DAY
 

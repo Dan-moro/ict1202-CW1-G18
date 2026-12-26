@@ -20,3 +20,4 @@ Guest band	Standard (1)	Premium (2)	Vegetarian (3)
 Validation rule: If menu type is not 1, 2, or 3, or the guest number is not a whole number from 10 to 2,000, display a helpful error message. Do not calculate a total or print a slip.
 
 Calculation: Catering total = number of guests × price per plate.
+MUKASA SALIM VU-BCD-2607-0423-DAY

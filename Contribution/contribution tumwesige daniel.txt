@@ -1,0 +1,11 @@
+Name:             TUMWESIGE DANIEL
+Registration number:    VU-BCS-2607-3507-DAY
+Role:                problem analyst
+What I produced:   
+	The pseudo code (design / pseudo code)
+	Designed the c program and rules of version c
+My main commits:
+	Added c code for the program
+	Added the pseudocode for the program
+
+     

@@ -1,1 +1,89 @@
+PSEUDOCODE
+Case 33, Version C: Event and Venue Hire
+Client: Amiri events company
+Rule: Catering price per plate depends on guest band and menu type.
 
+START
+
+    OUTPUT "EVENT AND VENUE HIRE - CATERING BOOKING"
+    OUTPUT "Client: A Small Events Company"
+    OUTPUT "Group 18"
+
+    OUTPUT "Enter menu type:"
+    OUTPUT "1 = Standard"
+    OUTPUT "2 = Premium"
+    OUTPUT "3 = Vegetarian"
+    INPUT menuType
+
+    IF menuType is not 1 AND menuType is not 2 AND menuType is not 3 THEN
+        OUTPUT "Rejected: Menu type must be 1, 2 or 3. No slip is printed."
+        END
+    END IF
+
+    OUTPUT "Enter number of guests (10 to 2,000):"
+    INPUT numberOfGuests
+
+    IF numberOfGuests is not a whole number OR numberOfGuests < 10 OR numberOfGuests > 2000 THEN
+        OUTPUT "Rejected: Number of guests must be a whole number from 10 to 2,000. No slip is printed."
+        END
+    END IF
+
+    IF numberOfGuests >= 10 AND numberOfGuests <= 99 THEN
+        guestBand = "10 to 99 guests"
+
+        IF menuType = 1 THEN
+            menuName = "Standard"
+            pricePerPlate = 25000
+        ELSE IF menuType = 2 THEN
+            menuName = "Premium"
+            pricePerPlate = 40000
+        ELSE
+            menuName = "Vegetarian"
+            pricePerPlate = 20000
+        END IF
+
+    ELSE IF numberOfGuests >= 100 AND numberOfGuests <= 299 THEN
+        guestBand = "100 to 299 guests"
+
+        IF menuType = 1 THEN
+            menuName = "Standard"
+            pricePerPlate = 22000
+        ELSE IF menuType = 2 THEN
+            menuName = "Premium"
+            pricePerPlate = 36000
+        ELSE
+            menuName = "Vegetarian"
+            pricePerPlate = 18000
+        END IF
+
+    ELSE
+        guestBand = "300 to 2,000 guests"
+
+        IF menuType = 1 THEN
+            menuName = "Standard"
+            pricePerPlate = 20000
+        ELSE IF menuType = 2 THEN
+            menuName = "Premium"
+            pricePerPlate = 32000
+        ELSE
+            menuName = "Vegetarian"
+            pricePerPlate = 16000
+        END IF
+    END IF
+
+    cateringTotal = numberOfGuests * pricePerPlate
+
+    OUTPUT "========== CATERING BOOKING SLIP =========="
+    OUTPUT "Client: A Small Events Company"
+    OUTPUT "Group: 18"
+    OUTPUT "Menu type: ", menuName
+    OUTPUT "Number of guests: ", numberOfGuests
+    OUTPUT "Guest band: ", guestBand
+    OUTPUT "Price per plate: UGX ", pricePerPlate
+    OUTPUT "Catering total: UGX ", cateringTotal
+    OUTPUT "============================================"
+
+END
+
+TUMWESIGE DANIEL VU-BCS-2607-3507-DAY
+ABDULHAKIM MUSSA BUGA VU-BSF-2607-4636-DAY
