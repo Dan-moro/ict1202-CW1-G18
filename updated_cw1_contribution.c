@@ -33,7 +33,7 @@ int main(void) {
     const char *band_name = "";
     const char *menu_name = "";
 
-    printf("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n");
+    printf("@@@@@@@@@@@@@@@ @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n");
     printf("Event & Venue Hire Calculator | %s | %s\n", CASE_VERSION, GROUP_TAG);
     printf("Client: %s\n", CLIENT_NAME);
     printf("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n\n");
