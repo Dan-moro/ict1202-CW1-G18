@@ -12,7 +12,7 @@ All valid inputs and calculated values.	Prepare and display a slip showing menu 
 Rates used by the program
 
 Guest band	Standard (1)	Premium (2)	Vegetarian (3)
-10–99 guests	UGX 25,000	UGX 36,000	UGX 20,000
+10–99 guests	UGX 25,000	UGX 40,000	UGX 20,000
 100–299 guests	UGX 22,000	UGX 36,000	UGX 18,000
 300–2,000 guests	UGX 20,000	UGX 32,000	UGX 16,000
 
