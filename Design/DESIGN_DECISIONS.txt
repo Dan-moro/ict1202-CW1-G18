@@ -22,3 +22,5 @@ Decision 5: How to read and check input
 We chose: fgets with scanf
 We also considered: scanf on its own
 Why: scanf would read 12.5 as 12 and continue. Our method rejects it, so the client never gets a slip for wrong input.
+ARUHO EMMANUEL VU-BAV-2607-0495-DAY
+MAKUBUYA HENRY VU-BSE-2607-5581-DAY
