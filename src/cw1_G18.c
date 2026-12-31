@@ -1,5 +1,5 @@
 /* Case 33, Version C: Event and Venue Hire - Catering Booking
-   Group 18 */
+    */
 #include <stdio.h>
 
 /* Price per plate in UGX (named rates) */
