@@ -1,0 +1,7 @@
+Name: Kajo Charles
+Reg. number: VU-DIT-2607-4383-DAY
+Role: Flow chart Designer
+What I produced:
+I and my co-member Elsie designed and created the project flow chart, showing the sequences of activities and decision making processes involved in the proposed system
+My main commits:
+a189a79 - Adding Flow chart G18
