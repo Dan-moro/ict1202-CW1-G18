@@ -1,6 +1,6 @@
 Repository: https://github.com/Dan-moro/ict1202-CW1-G18
 Final tag: cw1-final
-Commit ID: <40-character ID>
+Commit ID: 7b1ab13bc67d9bbcd64bbd524aeccce741f6da7a
 
 Group number: 18
 Case and version: Case 33, Version C (Event and Venue Hire)
