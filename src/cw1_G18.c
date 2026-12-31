@@ -1,6 +1,7 @@
 /* Case 33, Version C: Event and Venue Hire - Catering Booking
    Group 18 */
 #include <stdio.h>
+#include <time.h>
 
 /* Price per plate in UGX (named rates) */
 #define STANDARD_SMALL     25000
@@ -33,7 +34,7 @@ int main(void)
     const char *guestBand;
 
     printf("EVENT AND VENUE HIRE - CATERING BOOKING\n");
-    printf("Client: Amiri events and hire company\n");
+    printf("Client: A Small Events Company\n");
     printf("Group 18\n\n");
 
     /* INPUT and validate menu type */
@@ -126,13 +127,18 @@ int main(void)
 
     /* OUTPUT: booking slip */
     printf("\n========== CATERING BOOKING SLIP ==========\n");
-    printf("Client: Amiri events and hire company\n");
+    printf("Client: A Small Events Company\n");
     printf("Group: 18\n");
-    printf("Menu type: %s\n", menuName);
-    printf("Number of guests: %d\n", numberOfGuests);
-    printf("Guest band: %s\n", guestBand);
-    printf("Price per plate: UGX %ld\n", pricePerPlate);
-    printf("Catering total: UGX %ld\n", cateringTotal);
+    /* Extension 1: receipt number from the clock */
+    printf("%-18s G18-%ld\n", "Receipt number:", (long)time(NULL));
+    printf("%-18s %s\n", "Menu type:", menuName);
+    printf("%-18s %d\n", "Number of guests:", numberOfGuests);
+    printf("%-18s %s\n", "Guest band:", guestBand);
+    printf("%-18s UGX %10ld\n", "Price per plate:", pricePerPlate);
+    printf("%-18s UGX %10ld\n", "Catering total:", cateringTotal);
+    /* Extension 2: 50% deposit and balance */
+    printf("%-18s UGX %10ld\n", "Deposit (50%):", cateringTotal / 2);
+    printf("%-18s UGX %10ld\n", "Balance due:", cateringTotal - cateringTotal / 2);
     printf("============================================\n");
 
     return 0;
