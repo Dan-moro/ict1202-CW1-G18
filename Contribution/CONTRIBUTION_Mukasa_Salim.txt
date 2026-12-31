@@ -1,0 +1,11 @@
+name: MUKASA SALIM 
+reg NO: VU-BCD-2607-0423-DAY
+role: Analyist and psedo code contributer
+
+MY MAIN COMMITS;
+Added the IPO table to the text file
+Added a screen shot of row3
+created project folders
+removed unnecessary txt files
+
+
