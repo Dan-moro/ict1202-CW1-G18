@@ -4,7 +4,7 @@ Commit ID: <40-character ID>
 
 Group number: 18
 Case and version: Case 33, Version C (Event and Venue Hire)
-Client: Amiri Events and hire company
+Client: A Small Events Company
 
 MEMBERS (name - registration number - role)
 Kajo Charles - VU-DIT-2607-4383-DAY - Flowchart designer

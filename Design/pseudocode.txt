@@ -1,6 +1,6 @@
 PSEUDOCODE
 Case 33, Version C: Event and Venue Hire
-Client: Amiri events company
+Client: A Small Events Company
 Rule: Catering price per plate depends on guest band and menu type.
 
 START
