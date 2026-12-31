@@ -33,7 +33,7 @@ int main(void)
     const char *guestBand;
 
     printf("EVENT AND VENUE HIRE - CATERING BOOKING\n");
-    printf("Client: A Small Events Company\n");
+    printf("Client: Amiri events and hire company\n");
     printf("Group 18\n\n");
 
     /* INPUT and validate menu type */
@@ -126,7 +126,7 @@ int main(void)
 
     /* OUTPUT: booking slip */
     printf("\n========== CATERING BOOKING SLIP ==========\n");
-    printf("Client: A Small Events Company\n");
+    printf("Client: Amiri events and hire company\n");
     printf("Group: 18\n");
     printf("Menu type: %s\n", menuName);
     printf("Number of guests: %d\n", numberOfGuests);
