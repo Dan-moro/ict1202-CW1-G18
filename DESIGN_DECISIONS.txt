@@ -1,0 +1,24 @@
+Decision 1: How to store money amounts
+We chose: long numbers, in whole shillings
+We also considered: float
+Why: All our prices are whole shillings and guests are whole numbers, so we never need decimals. float can lose accuracy on large totals.
+
+Decision 2: How to store the prices per plate
+We chose: named constants using #define
+We also considered: typing the numbers inside the 'if' statements
+Why: The names show which menu and band each price is for. If the client changes a price, we edit it in one place.
+
+Decision 3: How to choose the guest band
+We chose: if / else if
+We also considered: switch
+Why: The bands are ranges, such as 10 to 99. A standard switch checks single values, so if / else if suits ranges better.
+
+Decision 4: How to choose the menu type
+We chose: if / else if inside each guest band
+We also considered: switch
+Why: There are only three menus, so if / else if is short and easy to follow, and it matches how we choose the band.
+
+Decision 5: How to read and check input
+We chose: fgets with scanf
+We also considered: scanf on its own
+Why: scanf would read 12.5 as 12 and continue. Our method rejects it, so the client never gets a slip for wrong input.
