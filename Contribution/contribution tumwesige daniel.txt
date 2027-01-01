@@ -1,11 +1,13 @@
-Name:             TUMWESIGE DANIEL
+Name:             TUMWESIGE DANIEL, Group leader
 Registration number:    VU-BCS-2607-3507-DAY
-Role:                designed c code file
+Role:                designed c code file, pseud0 code design
 What I produced:   
 	The pseudo code (design / pseudo code)
 	Designed the c program and rules of version c
 My main commits:
-	included the c code for the program
-	 included the pseudocode for the program
+	Added the c code for the program
+	Added the pseudocode for the program
+     Added the row 1 and row 2 screenshots
+     designed the five folders and the text files 
 
      
