@@ -2,13 +2,16 @@ Name: Kajo Charles
 Reg. number: VU-DIT-2607-4383-DAY
 Role: Flowchart designer
 What I produced:
-Project flowchart and its redrawn version with my co-member Elsie 
+The flowchart and its redrawn version, with Elsie
 The row 3 test screenshots
-A small code update to the client name
+The receipt number, deposit and balance update to the code
 The design decisions file
+The README file
 My main commits:
- a189a79 Add first flowchart
- e3f527d Add redrawn flowchart
- 2c84cee Add row 3 screenshots
- 17520b5 Update code
- c31470d Add design decisions
+a189a79 Add first flowchart
+e3f527d Add redrawn flowchart
+6130baf Add receipt number, deposit and balance to the code
+4560ca3 Add final row 3 screenshots
+c31470d Add design decisions
+d1a3c61 Add README
+
