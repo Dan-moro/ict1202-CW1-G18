@@ -9,8 +9,8 @@ Client: A Small Events Company
 MEMBERS (name - registration number - role)
 Kajo Charles - VU-DIT-2607-4383-DAY - Flowchart designer
 Nampereza Tendo Elsie - VU-DIT-2607-0278-DAY- Flowchart designer
-Tumwesige Daniel - VU-BCS-2607-3507-DAY - designed the c code file, pseudocode
-Tayebwa Victor - VU-BSF-2607-3507-DAY - IPO table
+Tumwesige Daniel - VU-BCS-2607-3507-DAY - designed the c code file, pseudocode, Group leader
+Tayebwa Victor - VU-BSF-2607-0924-DAY - IPO table
 Makubuya Henry - VU-BSE-2607-5581-DAY -  c code file
 Mukasa Salim - VU-BCD-2607-0423-DAY - IPO table analyst
 Abili Emmanuel Castro - VU-BSF-2607-0176-DAY - <role>
